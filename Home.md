@@ -39,6 +39,6 @@ EXP ::= VAL | let VAR : TYPE = RHS in EXP
 RHS ::= VAL | VAL VAL | VAL + VAL | VAL * VAL
 VAL ::= VAR | lam VAR. EXP
 TYPE ::= Int | TYPE -> TYPE
+```
 
 ## In the future
-```
