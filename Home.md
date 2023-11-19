@@ -65,7 +65,11 @@ Why should anyone prefer our language over existing array languages? Why shouldn
 
 Why should anyone prefer our language over FORTRAN and Futhark? Why shouldn't? What did we take from them?
 
-## Idris, Haskell, C++
+## C++, Rust
+
+Why should anyone prefer our language over C++ and Rust? Why shouldn't? What did we take from them?
+
+## Idris, Haskell
 
 Why should anyone prefer our language over other general-purpose languages with dependent types? Why shouldn't? What did we take from them?
 
