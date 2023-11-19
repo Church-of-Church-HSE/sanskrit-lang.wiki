@@ -25,8 +25,10 @@ main : Int = dup -1 | x => x * 2
 ## In the future
 
 - [ ] Import syntax (and import architecture)
+- [ ] Typed holes
 - [ ] Custom binary operators
 - [ ] Macros / tactics
+- [ ] Implicit arguments
 
 # IR sketches
 
