@@ -42,3 +42,33 @@ TYPE ::= Int | TYPE -> TYPE
 ```
 
 ## In the future
+
+# Comparisons & inspirations
+
+## Wolfram, MATLAB and other CAS
+
+Why should anyone prefer our language over existing [computer algebra systems](https://en.wikipedia.org/wiki/Computer_algebra_system)? Why shouldn't? What did we take from them?
+
+## Python, R
+
+Why should anyone prefer our language over existing languages for statistical computing? Why shouldn't? What did we take from them?
+
+## Julia
+
+Why should anyone prefer our language over Julia? Why shouldn't? What did we take from it?
+
+## APL, J and other array languages
+
+Why should anyone prefer our language over existing array languages? Why shouldn't? What did we take from them?
+
+## FORTRAN
+
+Why should anyone prefer our language over FORTRAN? Why shouldn't? What did we take from it?
+
+## Idris, Haskell, C++
+
+Why should anyone prefer our language over other general-purpose languages with dependent types? Why shouldn't? What did we take from them?
+
+## Lean, Arend, Agda
+
+Why should anyone prefer our language over other theorem provers? Why shouldn't? What did we take from them?
