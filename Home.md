@@ -61,9 +61,9 @@ Why should anyone prefer our language over Julia? Why shouldn't? What did we tak
 
 Why should anyone prefer our language over existing array languages? Why shouldn't? What did we take from them?
 
-## FORTRAN
+## FORTRAN, Futhark
 
-Why should anyone prefer our language over FORTRAN? Why shouldn't? What did we take from it?
+Why should anyone prefer our language over FORTRAN and Futhark? Why shouldn't? What did we take from them?
 
 ## Idris, Haskell, C++
 
