@@ -82,10 +82,12 @@ Why should anyone prefer our language over other theorem provers? Why shouldn't?
 
 # crack.build
 
-Хранит [[BuildUnit]] в обратной топологической сортировке в формате json. Внутренний массив представляет собой
+Хранит ``[[BuildUnit]]`` в обратной топологической сортировке в формате json. Внутренний массив представляет собой
 компоненту сильной связности зависимостей.
 
+```rust
 struct BuildUnit {
     dir: OsString, // папка зависимости в папке project_root/deps
     name_map: BTreeMap<String, OsString>, // module name -> dir name in project_root/deps
 }
+```
