@@ -79,3 +79,13 @@ Why should anyone prefer our language over other general-purpose languages with 
 ## Lean, Arend, Agda
 
 Why should anyone prefer our language over other theorem provers? Why shouldn't? What did we take from them?
+
+# crack.build
+
+Хранит [[BuildUnit]] в обратной топологической сортировке в формате json. Внутренний массив представляет собой
+компоненту сильной связности зависимостей.
+
+struct BuildUnit {
+    dir: OsString, // папка зависимости в папке project_root/deps
+    name_map: BTreeMap<String, OsString>, // module name -> dir name in project_root/deps
+}
